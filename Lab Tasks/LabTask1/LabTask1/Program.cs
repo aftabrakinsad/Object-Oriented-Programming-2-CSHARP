@@ -15,7 +15,7 @@ namespace LabTask1
             int y = (int) x; 
 
             Console.WriteLine("Name: Rakin Sad Aftab");
-            Console.WriteLine("ID: 20-41991-1");
+            Console.WriteLine("ID: XX-XXXXX-X");
             Console.WriteLine();
             Console.Write("Implicit Type Casting: ");
             Console.WriteLine(a + b);
