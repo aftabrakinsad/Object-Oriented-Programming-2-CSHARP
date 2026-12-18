@@ -9,8 +9,8 @@ namespace LabTask2
             // Displaying using the empty constructor.
             Rakinsadaftab r1 = new Rakinsadaftab();
             r1.setName("Aftab Rakin Sad");
-            r1.setId("20-41991-1");
-            r1.setCGPA(3.72F);
+            r1.setId("XX-XXXXX-X");
+            r1.setCGPA(3.00F);
             r1.setSemester("6");
             r1.setProgram("Computer Science Engineering");
             r1.setUniversity("American International University Bangladesh");
@@ -18,7 +18,7 @@ namespace LabTask2
 
 
             // Displaying using the parameterized constructor. 
-            Rakinsadaftab r2 = new Rakinsadaftab("Rakin Sad Aftab", "20-41991-1", 3.72F, "6", "Computer Science Engineering", "American International University Bangladesh");
+            Rakinsadaftab r2 = new Rakinsadaftab("Rakin Sad Aftab", "XX-XXXXX-X", 3.00F, "6", "Computer Science Engineering", "American International University Bangladesh");
             r2.Display();
 
 
